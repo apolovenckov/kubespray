@@ -1,0 +1,5 @@
+---
+# Alias for ALT OS where ID might be "alt"
+- name: Import ALT Linux bootstrap tasks
+  import_tasks: altlinux.yml
+
